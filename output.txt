@@ -1,0 +1,31 @@
+--- 1. Stall card ---
++--------------------------------+
+| Stall : Ekai's Fish Stall      |
+| Owner : Ekai                   |
+| Town  : Kalokol                |
+| Phone : Not available          |
++--------------------------------+
+
+--- 2. Total price ---
+7 kg at KES 250 per kg = KES 1750
+
+--- 4. Price list ---
+   1 kg  ->  KES   250
+   2 kg  ->  KES   500
+   3 kg  ->  KES   750
+   4 kg  ->  KES  1000
+   5 kg  ->  KES  1250
+   6 kg  ->  KES  1500
+   7 kg  ->  KES  1750
+   8 kg  ->  KES  2000
+   9 kg  ->  KES  2250
+  10 kg  ->  KES  2250
+  11 kg  ->  KES  2475
+  12 kg  ->  KES  2700
+
+--- 5. Today's sales ---
+Sold 14 kg, total KES 3150
+Advice: Great day!
+
+--- 6. Solar panel savings ---
+A KES 12000 solar panel takes 8 weeks at KES 1500 a week.
